@@ -49,7 +49,3 @@ Each automation runs at a time on the weekdays you choose. **Test automation** r
 ## Good to know
 
 Your automations are stored only on your phone. Music steps use your own Spotify or Apple Music account.
-
-----
-
-free, as is, no warranty
